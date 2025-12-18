@@ -1,0 +1,7 @@
+{
+  "name": "MileTrack Pro",
+  "description": "Professional mileage tracking application with automatic distance calculation, expense reporting, and AI-powered trip analysis.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
